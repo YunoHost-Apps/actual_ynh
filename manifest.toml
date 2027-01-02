@@ -7,7 +7,7 @@ name = "Actual"
 description.en = "Local-first personal finance tool"
 description.fr = "Premier outil de finances personnelles local"
 
-version = "26.12.0~ynh1"
+version = "27.1.0~ynh1"
 
 maintainers = ["Quiwy"]
 
@@ -43,8 +43,8 @@ ram.runtime = "150M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/actualbudget/actual/archive/refs/tags/v26.12.0.tar.gz"
-    sha256 = "e6b1ae68bddba4ef554880ff84aa5ef784cf99cf94fbc15c0eaa3be3393c479e"
+    url = "https://github.com/actualbudget/actual/archive/refs/tags/v27.1.0.tar.gz"
+    sha256 = "e24b9f89c10c5326d447731f06265594bca447ca820a9b982ef8c98d02634e04"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
